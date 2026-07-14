@@ -1,4 +1,6 @@
 .callout {
+    background-color: #247;
+    color: #fff;
 	
 }
 
@@ -7,7 +9,7 @@
 }
 
 blockquote {
-	
+	margin: 0;
 }
 
 cite {
